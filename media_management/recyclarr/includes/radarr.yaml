@@ -1,6 +1,6 @@
-# https://trash-guides.info/Radarr/Radarr-collection-of-custom-formats/
 delete_old_custom_formats: false
-custom_formats:
+custom_formats: # https://recyclarr.dev/reference/configuration/custom-formats/
+  # https://trash-guides.info/Radarr/Radarr-collection-of-custom-formats/
   - trash_ids:
     ########## Special Editions, scores at 1,000,000 ##########
     - 957d0f44b592285f26449575e8b1167e # Special Edition
@@ -52,10 +52,10 @@ custom_formats:
     # Remux (in radarr)
     # Not 1080p (in radarr)
     # Not 2160p (in radarr-4K)
-media_naming:
-  folder: plex-tmdb 
+media_naming: # https://recyclarr.dev/reference/configuration/media-naming/
+  folder: plex-tmdb
   movie:
     rename: true
-    standard: plex-tmdb 
-quality_definition:
+    standard: plex-tmdb
+quality_definition: # https://recyclarr.dev/reference/configuration/quality-definition/
   type: movie

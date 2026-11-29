@@ -4,6 +4,12 @@
 # For the settings file reference guide, visit the link to the wiki below:
 # https://recyclarr.dev/wiki/yaml/settings-reference/
 
+server:
+  schedule:
+    cron: 0 4 * * *
+  logging:  # <<< OPTIONAL: text logs in `docker logs`, like v8
+    format: text
+
 # Comments in base_url and urls are to prevent vscode from complaining
 notifications:
   verbosity: normal # Options: normal, detailed, minimal

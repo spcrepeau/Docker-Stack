@@ -1,6 +1,6 @@
-# https://trash-guides.info/Radarr/Radarr-collection-of-custom-formats/
 delete_old_custom_formats: false
-custom_formats:
+custom_formats: # https://recyclarr.dev/reference/configuration/custom-formats/
+  # https://trash-guides.info/Radarr/Radarr-collection-of-custom-formats/
   ########## Special Editions, scores at 1,000,000 ##########
   - trash_ids:
     - 957d0f44b592285f26449575e8b1167e # Special Edition
@@ -172,14 +172,14 @@ custom_formats:
         score: -1000000
   # Not 2160p (JSON file must be manually imported)
   #   score: -10000000
-media_naming:
-  folder: plex-tmdb 
+media_naming: # https://recyclarr.dev/reference/configuration/media-naming/
+  folder: plex-tmdb
   movie:
     rename: true
-    standard: plex-tmdb 
-quality_definition:
+    standard: plex-tmdb
+quality_definition: # https://recyclarr.dev/reference/configuration/quality-definition/
   type: movie
-quality_profiles:
+quality_profiles: # https://recyclarr.dev/reference/configuration/quality-profiles/
   # Set Language to Original after the profile is created
   - name: 2160p
     reset_unmatched_scores:

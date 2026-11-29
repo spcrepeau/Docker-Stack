@@ -1,6 +1,6 @@
-# https://trash-guides.info/Sonarr/sonarr-collection-of-custom-formats/
 delete_old_custom_formats: false
-custom_formats:
+custom_formats: # https://recyclarr.dev/reference/configuration/custom-formats/
+  # https://trash-guides.info/Sonarr/sonarr-collection-of-custom-formats/
   - trash_ids:
     ########## Anime Dual Audio, scores at 1,000,000 ##########
     # Dual Audio (in sonarr-anime)
@@ -50,7 +50,7 @@ custom_formats:
     # ToonsHub No Subs (in sonarr-anime)
     # Remux
     # Not 1080p
-media_naming:
+media_naming: # https://recyclarr.dev/reference/configuration/media-naming/
   series: plex-tvdb
   season: default
   episodes:

@@ -77,6 +77,8 @@
 sudo docker exec -it recyclarr bash
 # Run the sync command in the recyclarr shell
 recyclarr sync
+# To run command directly
+sudo docker exec recyclarr recyclarr sync
 ```
 
 ### radarr.yaml and sonarr.yaml

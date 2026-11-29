@@ -38,7 +38,7 @@ services:
 
   authentik_server:
     <<: *default_container
-    image: ghcr.io/goauthentik/server:2026.5.6
+    image: ghcr.io/goauthentik/server:${AUTHENTIK_VERSION}
     container_name: authentik_server
     command: server
     depends_on:
@@ -70,7 +70,7 @@ services:
 
   authentik_worker:
     <<: *default_container
-    image: ghcr.io/goauthentik/server:2026.5.6
+    image: ghcr.io/goauthentik/server:${AUTHENTIK_VERSION}
     container_name: authentik_worker
     command: worker
     depends_on:

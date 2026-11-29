@@ -1,6 +1,6 @@
-# https://trash-guides.info/Sonarr/sonarr-collection-of-custom-formats/
 delete_old_custom_formats: false
-custom_formats:
+custom_formats: # https://recyclarr.dev/reference/configuration/custom-formats/
+  # https://trash-guides.info/Sonarr/sonarr-collection-of-custom-formats/
   ########## Video Sources, scores using 100,000's ##########
   # Bluray (JSON file must be manually imported)
   #   score: 400000
@@ -169,7 +169,7 @@ custom_formats:
   #   score: -10000000
   # Not 1080p (JSON file must be manually imported)
   #   score: -10000000
-media_naming:
+media_naming: # https://recyclarr.dev/reference/configuration/media-naming/
   series: plex-tvdb
   season: default
   episodes:
@@ -177,9 +177,9 @@ media_naming:
     standard: default
     daily: default
     anime: default
-quality_definition:
+quality_definition: # https://recyclarr.dev/reference/configuration/quality-definition/
   type: series
-quality_profiles:
+quality_profiles: # https://recyclarr.dev/reference/configuration/quality-profiles/
   - name: 1080p - TV
     reset_unmatched_scores:
       enabled: false

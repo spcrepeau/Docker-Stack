@@ -98,10 +98,11 @@ services:
 
   recyclarr:
     <<: *default_container
-    image: ghcr.io/recyclarr/recyclarr:8
+    image: ghcr.io/recyclarr/recyclarr:9
     container_name: recyclarr
     environment:
       TZ: ${TZ}
+      RECYCLARR_API_KEY_FILE: /run/secrets/recyclarr_API
       RADARR_URL: http://${HOST_DSM_HOSTNAME}:${RADARR_PORT_7878}
       RADARR4K_URL: http://${HOST_DSM_HOSTNAME}:${RADARR4K_PORT_7878}
       SONARR_URL: http://${HOST_DSM_HOSTNAME}:${SONARR_PORT_8989}
@@ -113,6 +114,7 @@ services:
     volumes:
       - ${DOCKER_DIR}/media_management/recyclarr:/config
     secrets:
+      - recyclarr_API
       - radarr_API
       - radarr-4k_API
       - sonarr_API
@@ -230,6 +232,8 @@ secrets:
     file: ${SECRETS_DIR}/radarr_API.txt
   radarr-4k_API:
     file: ${SECRETS_DIR}/radarr-4k_API.txt
+  recyclarr_API:
+    file: ${SECRETS_DIR}/recyclarr_API.txt
   sonarr_API:
     file: ${SECRETS_DIR}/sonarr_API.txt
   sonar-anime_API:

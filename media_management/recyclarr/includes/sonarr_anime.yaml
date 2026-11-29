@@ -1,6 +1,6 @@
-# https://trash-guides.info/Sonarr/sonarr-collection-of-custom-formats/
 delete_old_custom_formats: false
-custom_formats:
+custom_formats: # https://recyclarr.dev/reference/configuration/custom-formats/
+  # https://trash-guides.info/Sonarr/sonarr-collection-of-custom-formats/
   ########## Anime Dual Audio, scores at 1,000,000 ##########
   # Dual Audio (JSON file must be manually imported, use this edited one instead of Trash Guide's)
   #   score: 1000000
@@ -176,7 +176,7 @@ custom_formats:
   #   score: -10000000
   # Not 1080p (JSON file must be manually imported)
   #   score: -10000000
-media_naming:
+media_naming: # https://recyclarr.dev/reference/configuration/media-naming/
   series: plex-tvdb
   season: default
   episodes:
@@ -184,9 +184,9 @@ media_naming:
     standard: default
     daily: default
     anime: default
-quality_definition:
+quality_definition: # https://recyclarr.dev/reference/configuration/quality-definition/
   type: anime
-quality_profiles:
+quality_profiles: # https://recyclarr.dev/reference/configuration/quality-profiles/
   - name: 1080p - Anime
     reset_unmatched_scores:
       enabled: false
